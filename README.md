@@ -10,7 +10,7 @@ What it does
 
 Installation
 1. Extract the ZIP into a folder.
-2. Open chrome://extensions in Chrome or Helium.
+2. Open chrome://extensions in Chrome or Helium or your Chrome based browser (**MUST BE CHROME BASED**)
 3. Enable Developer mode > Load unpacked > select this folder.
 4. Disable previous Sparx solver extensions to avoid overlapping controls.
 5. Visit https://chat.deepseek.com and sign in normally.
