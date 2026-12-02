@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Sparx DeepSeek Bridge",
+  "version": "1.0.4",
+  "description": "Use a signed-in DeepSeek chat for reading-comprehension assistance on Sparx Reader. Inspired by ZeroScript.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://reader.sparx-learning.com/*",
+    "https://chat.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://reader.sparx-learning.com/*"
+      ],
+      "js": [
+        "sparx.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://chat.deepseek.com/*"
+      ],
+      "js": [
+        "deepseek.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
